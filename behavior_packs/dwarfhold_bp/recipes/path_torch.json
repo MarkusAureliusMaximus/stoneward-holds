@@ -1,0 +1,25 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "dwarfhold:path_torch"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["C  ", "S  ", "D  "],
+    "key": {
+      "C": {
+        "item": "minecraft:coal"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      },
+      "D": {
+        "item": "minecraft:cobbled_deepslate"
+      }
+    },
+    "result": {
+      "item": "dwarfhold:path_torch",
+      "count": 4
+    }
+  }
+}

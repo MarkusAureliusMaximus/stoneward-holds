@@ -1,0 +1,111 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "dwarfhold:dwarf_child",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false,
+      "properties": {
+        "dwarfhold:act": {
+          "type": "int",
+          "range": [0, 5],
+          "default": 0,
+          "client_sync": true
+        },
+        "dwarfhold:walking": {
+          "type": "int",
+          "range": [0, 1],
+          "default": 0,
+          "client_sync": true
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": ["dwarfhold", "dwarf_child", "npc", "mob"]
+      },
+      "minecraft:scale": {
+        "value": 0.55
+      },
+      "minecraft:collision_box": {
+        "width": 0.45,
+        "height": 0.75
+      },
+      "minecraft:health": {
+        "value": 12,
+        "max": 12
+      },
+      "minecraft:movement": {
+        "value": 0.16
+      },
+      "minecraft:navigation.walk": {
+        "can_walk": true,
+        "can_jump": true,
+        "can_open_doors": true,
+        "can_pass_doors": true,
+        "avoid_damage_blocks": true,
+        "using_door_annotation": true,
+        "blocks_to_avoid": [
+          "minecraft:lava",
+          "minecraft:fire",
+          "minecraft:campfire",
+          "minecraft:magma",
+          "minecraft:cactus"
+        ]
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:nameable": {},
+      "minecraft:home": {
+        "restriction_radius": 96,
+        "restriction_type": "random_movement"
+      },
+      "minecraft:hurt_on_condition": {
+        "damage_conditions": [
+          {
+            "filters": {
+              "test": "in_lava",
+              "subject": "self",
+              "operator": "==",
+              "value": true
+            },
+            "cause": "lava",
+            "damage_per_tick": 4
+          }
+        ]
+      },
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0,
+        "breathes_air": true
+      },
+      "minecraft:persistent": {},
+      "minecraft:annotation.open_door": {},
+      "minecraft:behavior.float": {
+        "priority": 0
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 8,
+        "look_distance": 8,
+        "probability": 0.06
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 15,
+        "xz_dist": 2,
+        "y_dist": 1,
+        "speed_multiplier": 0.5
+      },
+      "minecraft:behavior.open_door": {
+        "priority": 5,
+        "close_door_after": true
+      }
+    }
+  }
+}

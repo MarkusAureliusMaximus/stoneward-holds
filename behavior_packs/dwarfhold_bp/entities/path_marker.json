@@ -1,0 +1,350 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "dwarfhold:path_marker",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "component_groups": {
+      "as_slot_0": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_0"
+          ]
+        }
+      },
+      "as_slot_1": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_1"
+          ]
+        }
+      },
+      "as_slot_2": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_2"
+          ]
+        }
+      },
+      "as_slot_3": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_3"
+          ]
+        }
+      },
+      "as_slot_4": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_4"
+          ]
+        }
+      },
+      "as_slot_5": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_5"
+          ]
+        }
+      },
+      "as_slot_6": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_6"
+          ]
+        }
+      },
+      "as_slot_7": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_7"
+          ]
+        }
+      },
+      "as_slot_8": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_8"
+          ]
+        }
+      },
+      "as_slot_9": {
+        "minecraft:type_family": {
+          "family": [
+            "inanimate",
+            "path_marker",
+            "marker_slot_9"
+          ]
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "inanimate",
+          "path_marker"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.2,
+        "height": 0.2
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:cannot_be_attacked": {},
+      "minecraft:fire_immune": {},
+      "minecraft:health": {
+        "value": 99999,
+        "max": 99999
+      },
+      "minecraft:movement": {
+        "value": 0
+      },
+      "minecraft:persistent": {},
+      "minecraft:nameable": {
+        "always_show": false,
+        "allow_name_tag_renaming": false
+      }
+    },
+    "events": {
+      "dwarfhold:as_slot_0": {
+        "add": {
+          "component_groups": [
+            "as_slot_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_1": {
+        "add": {
+          "component_groups": [
+            "as_slot_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_2": {
+        "add": {
+          "component_groups": [
+            "as_slot_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_3": {
+        "add": {
+          "component_groups": [
+            "as_slot_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_4": {
+        "add": {
+          "component_groups": [
+            "as_slot_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_5": {
+        "add": {
+          "component_groups": [
+            "as_slot_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_6": {
+        "add": {
+          "component_groups": [
+            "as_slot_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_7",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_7": {
+        "add": {
+          "component_groups": [
+            "as_slot_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_8",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_8": {
+        "add": {
+          "component_groups": [
+            "as_slot_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_9"
+          ]
+        }
+      },
+      "dwarfhold:as_slot_9": {
+        "add": {
+          "component_groups": [
+            "as_slot_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "as_slot_0",
+            "as_slot_1",
+            "as_slot_2",
+            "as_slot_3",
+            "as_slot_4",
+            "as_slot_5",
+            "as_slot_6",
+            "as_slot_7",
+            "as_slot_8"
+          ]
+        }
+      }
+    }
+  }
+}

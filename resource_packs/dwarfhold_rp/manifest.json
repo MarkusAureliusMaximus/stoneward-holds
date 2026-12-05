@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Stoneward Holds Resources",
+    "description": "Dwarf holds delved into stone mountains. Pack 1.5.0.",
+    "uuid": "6efa74ba-7573-4309-b9c7-a6dac3303398",
+    "version": [
+      1,
+      5,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "5a2d559d-d121-4c8f-9281-070ebffc4c0f",
+      "version": [
+        1,
+        5,
+        0
+      ]
+    }
+  ]
+}

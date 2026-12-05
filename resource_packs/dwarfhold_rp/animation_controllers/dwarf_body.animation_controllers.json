@@ -1,0 +1,52 @@
+{
+  "format_version": "1.10.0",
+  "animation_controllers": {
+    "controller.animation.dwarf_body.move": {
+      "initial_state": "idle",
+      "states": {
+        "idle": {
+          "blend_transition": 0.15,
+          "animations": ["idle", "look_at_target"],
+          "transitions": [
+            {
+              "walk": "(query.modified_move_speed > 0.04 || query.property('dwarfhold:walking') == 1) && query.property('dwarfhold:act') != 4"
+            },
+            {
+              "act_override": "query.property('dwarfhold:act') == 4 || (query.property('dwarfhold:act') != 0 && query.modified_move_speed < 0.04 && query.property('dwarfhold:walking') == 0)"
+            }
+          ]
+        },
+        "walk": {
+          "blend_transition": 0.08,
+          "animations": ["walk", "look_at_target"],
+          "transitions": [
+            {
+              "idle": "query.modified_move_speed < 0.04 && query.property('dwarfhold:walking') == 0 && query.property('dwarfhold:act') == 0"
+            },
+            {
+              "act_override": "query.property('dwarfhold:act') == 4 || (query.modified_move_speed < 0.04 && query.property('dwarfhold:walking') == 0 && query.property('dwarfhold:act') != 0)"
+            }
+          ]
+        },
+        "act_override": {
+          "blend_transition": 0.12,
+          "animations": [
+            { "work": "query.property('dwarfhold:act') == 1" },
+            { "mine": "query.property('dwarfhold:act') == 2" },
+            { "wave": "query.property('dwarfhold:act') == 3" },
+            { "sleep": "query.property('dwarfhold:act') == 4" },
+            { "carry": "query.property('dwarfhold:act') == 5" }
+          ],
+          "transitions": [
+            {
+              "idle": "query.property('dwarfhold:act') == 0 && query.modified_move_speed < 0.04 && query.property('dwarfhold:walking') == 0"
+            },
+            {
+              "walk": "(query.modified_move_speed > 0.04 || query.property('dwarfhold:walking') == 1) && query.property('dwarfhold:act') != 4"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

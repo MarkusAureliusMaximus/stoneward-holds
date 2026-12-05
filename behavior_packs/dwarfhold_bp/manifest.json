@@ -1,0 +1,54 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Stoneward Holds Behaviors",
+    "description": "Dwarf holds delved into stone mountains. Pack 1.5.0.",
+    "uuid": "c33f5714-3785-47fa-93c9-7a4b418ab8e9",
+    "version": [
+      1,
+      5,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "045d6ccb-a1dd-4aa5-ac15-4ea0a35abc84",
+      "version": [
+        1,
+        5,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "2693785c-fd00-4abf-bdcb-3b0ef4051e69",
+      "entry": "scripts/main.js",
+      "version": [
+        1,
+        5,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "6efa74ba-7573-4309-b9c7-a6dac3303398",
+      "version": [
+        1,
+        5,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.9.0"
+    }
+  ]
+}

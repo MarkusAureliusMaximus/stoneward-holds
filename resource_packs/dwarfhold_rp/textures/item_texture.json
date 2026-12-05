@@ -1,0 +1,21 @@
+{
+  "resource_pack_name": "dwarfhold_rp",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "delving_charter": {
+      "textures": "textures/items/delving_charter"
+    },
+    "rune_seal": {
+      "textures": "textures/items/rune_seal"
+    },
+    "waybread": {
+      "textures": "textures/items/waybread"
+    },
+    "hold_axe": {
+      "textures": "textures/items/hold_axe"
+    },
+    "dwarf_helm": {
+      "textures": "textures/items/dwarf_helm"
+    }
+  }
+}

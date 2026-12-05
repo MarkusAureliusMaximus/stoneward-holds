@@ -1,0 +1,40 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "dwarfhold:dwarf_doorwarden",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/doorwarden"
+      },
+      "geometry": {
+        "default": "geometry.dwarf_body"
+      },
+      "render_controllers": [
+        "controller.render.dwarf_npc"
+      ],
+      "spawn_egg": {
+        "base_color": "#9AA3AE",
+        "overlay_color": "#2A3140"
+      },
+      "animations": {
+        "idle": "animation.dwarf_body.idle",
+        "walk": "animation.dwarf_body.walk",
+        "look_at_target": "animation.dwarf_body.look_at_target",
+        "work": "animation.dwarf_body.work",
+        "mine": "animation.dwarf_body.mine",
+        "wave": "animation.dwarf_body.wave",
+        "sleep": "animation.dwarf_body.sleep",
+        "carry": "animation.dwarf_body.carry",
+        "move": "controller.animation.dwarf_body.move"
+      },
+      "scripts": {
+        "animate": [
+          "move"
+        ]
+      }
+    }
+  }
+}

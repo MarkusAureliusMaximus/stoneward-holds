@@ -1,0 +1,36 @@
+## Stoneward Holds — lamp-lit halls under the ridge.
+
+entity.dwarfhold:dwarf_lord.name=Bram Stoneward
+item.spawn_egg.entity.dwarfhold:dwarf_lord.name=Spawn Bram Stoneward
+entity.dwarfhold:dwarf_steward.name=Orin Hallkeep
+item.spawn_egg.entity.dwarfhold:dwarf_steward.name=Spawn Orin Hallkeep
+entity.dwarfhold:dwarf_doorwarden.name=Duran Gateward
+item.spawn_egg.entity.dwarfhold:dwarf_doorwarden.name=Spawn Duran Gateward
+entity.dwarfhold:dwarf_warden.name=Kazan Axeward
+item.spawn_egg.entity.dwarfhold:dwarf_warden.name=Spawn Kazan Axeward
+entity.dwarfhold:dwarf_smith.name=Torin Forgefather
+item.spawn_egg.entity.dwarfhold:dwarf_smith.name=Spawn Torin Forgefather
+entity.dwarfhold:dwarf_delver.name=Rurik Deepdelver
+item.spawn_egg.entity.dwarfhold:dwarf_delver.name=Spawn Rurik Deepdelver
+entity.dwarfhold:dwarf_mason.name=Brun Stonewright
+item.spawn_egg.entity.dwarfhold:dwarf_mason.name=Spawn Brun Stonewright
+entity.dwarfhold:dwarf_quartermaster.name=Hilda Vaultkeep
+item.spawn_egg.entity.dwarfhold:dwarf_quartermaster.name=Spawn Hilda Vaultkeep
+entity.dwarfhold:dwarf_runesmith.name=Svala Runekeep
+item.spawn_egg.entity.dwarfhold:dwarf_runesmith.name=Spawn Svala Runekeep
+entity.dwarfhold:dwarf_prospector.name=Einar Veinseeker
+item.spawn_egg.entity.dwarfhold:dwarf_prospector.name=Spawn Einar Veinseeker
+entity.dwarfhold:dwarf_child.name=Hold-child
+entity.dwarfhold:path_marker.name=Path Mark
+
+item.dwarfhold:delving_charter.name=Delving Charter
+item.dwarfhold:delving_charter=Delving Charter
+item.dwarfhold:rune_seal.name=Rune Seal
+item.dwarfhold:rune_seal=Rune Seal
+item.dwarfhold:waybread.name=Waybread
+item.dwarfhold:waybread=Waybread
+item.dwarfhold:hold_axe.name=Hold Axe
+item.dwarfhold:hold_axe=Hold Axe
+item.dwarfhold:dwarf_helm.name=Ridge Helm
+item.dwarfhold:dwarf_helm=Ridge Helm
+tile.dwarfhold:path_torch.name=Path Torch

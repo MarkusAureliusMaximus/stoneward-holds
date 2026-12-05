@@ -1,0 +1,11 @@
+*.mcaddon
+*.mcadd
+*.mcpack
+dist/
+build/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+.env
