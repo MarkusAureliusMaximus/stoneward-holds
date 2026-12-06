@@ -1,30 +1,19 @@
 # Stoneward Holds
 
-A Minecraft Bedrock add-on. Dwarves delve a city into a stone mountain: a cliff gate, a pillared great hall, clan rooms, a forge, a vault, a mason's cut, a mess, a rune niche, and a deep gallery. Ten dwarves walk that road and work their stations.
+A Minecraft **Bedrock** add-on in which a dwarf clan delves a working city into a stone mountain: a cliff gate, a pillared great hall, clan rooms, a forge, a vault, a mason's cut, a mess, a rune niche, and a deep gallery. Ten dwarves walk that road and work their stations.
 
-The life loop follows the same idea as the tiki grove mod: a waypoint graph, a personal path marker, and `follow_mob`. The buildings are underground holds, not jungle towns.
+The life loop uses a waypoint graph, a personal path marker, and `follow_mob`. The buildings are underground holds, not jungle towns. The names and lines are original, inspired by mountain-dwarf lore (gates cut into ridges, pillared halls, forges, vaults, and mines).
 
-Inspired by mountain-dwarf lore (gates cut into ridges, pillared halls, forges, vaults, and mines). The names and lines are original.
+Current version: **1.5.0**.
 
-## Pack
+## Features
 
-| | |
-|--|--|
-| Behavior | `behavior_packs/dwarfhold_bp` |
-| Resources | `resource_packs/dwarfhold_rp` |
-| Script | `@minecraft/server` 2.9.0 |
-| Engine | 1.26.0 or newer |
-| Version | 1.5.0 |
-
-Import file, after you build it: `StonewardHolds-1.5.0.mcaddon`.
-
-An already-open world keeps the old script until you reapply the packs. Save and quit, double-click the new mcaddon, then open the world again. The hold you already delved stays. The content log should show `stoneward-1.5.0`.
-
-```powershell
-powershell -File tools\pack_mcaddon.ps1
-```
-
-In Minecraft: double-click the mcaddon, or use Settings, then Global Resources, and turn on both Stoneward packs. Create a new world or apply the packs to an existing one. Creative is the fastest test.
+- **Found a hold** with a Delving Charter on a stone mountainside, or discover one while exploring mountain biomes (at least 480 blocks from another gate).
+- **Carved interiors**: a seven-by-five gate, pillared hall and throne, eight clan rooms, forge, vault, mason's cut, mess, rune niche, and a deep gallery.
+- **Ten dwarf roles**: lord, steward, smith, mason, quartermaster, runesmith, prospector, delver, doorwarden, and warden, plus extra crew from spawn eggs (up to sixteen).
+- **Jobs and supply chain**: delvers mine and mark trails with path torches; the quartermaster hauls ore, coal, and cobble; the smith smelts and crafts; the mason lines galleries and opens east rooms; the steward bakes bread; the runesmith binds seals; the warden patrols; the doorwarden and warden keep night watch.
+- **Children and kin**: enough bread in the mess can bear a child, who later grows into the craft the hold has fewest of. Sidebar objective `dwarf_hold` shows ore, ingots, bread, and kin.
+- **Trade and items**: empty-hand a dwarf to hear them, or trade for hold goods. Waybread gives a short regeneration; a rune seal gives resistance.
 
 ## How to found a hold
 
@@ -64,29 +53,60 @@ While you explore mountain biomes, a hold can also open on its own, at least 480
 
 Sidebar objective `dwarf_hold` shows ore, ingots, bread, and kin when the vaultkeep counts the chests.
 
-## Honest limit
+## Requirements
 
-This pack has not been clicked through inside Minecraft from this machine. Offline checks cover the waypoint graph and JSON. The first world test is yours. If a dwarf stands still, walk to them so the chunk stays loaded, then watch the path marker pull them along the corridor.
+- **Minecraft Bedrock Edition 1.26.0 or newer** (Windows, consoles, or mobile).
+- Script API module `@minecraft/server` **2.9.0**, declared as a stable (non-`beta`) dependency in the behavior pack manifest.
+- Both packs must be active on the world: **Stoneward Holds Behaviors** and **Stoneward Holds Resources**.
+- **World Experiments:** none required. The scripts are written for the stable module and do not use Beta APIs; entities are marked `is_experimental: false`. If a world refuses to load the behavior pack, turn on **Beta APIs** under Experiments and try again.
 
-## Development
+## Install the .mcaddon (Windows)
 
-Requirements: Python 3 (packing) and Node.js 18+ (offline tests). No npm packages are needed.
+1. Build `StonewardHolds-1.5.0.mcaddon` from source (see below). The file is gitignored, so it is not in the repo.
+2. On Windows, double-click the `.mcaddon`. Minecraft should open and import both packs. You can also import from inside Minecraft (Settings → Global Resources, or the Import button on a world's Resource Packs / Behavior Packs screens).
+3. Create a world (Creative is the fastest test) or edit an existing one.
+4. In **Edit World**, activate both packs:
+   - Resource Packs → My Packs → **Stoneward Holds Resources**
+   - Behavior Packs → My Packs → **Stoneward Holds Behaviors** (Minecraft may offer to turn on the matching resource pack)
+5. Leave Experiments off unless the pack fails to load, as noted above. Save and enter the world.
+6. An already-open world keeps the old script until you reapply the packs. Save and quit, import the new `.mcaddon`, then open the world again. The hold you already delved stays. The content log should show `stoneward-1.5.0`.
+
+## Build the .mcaddon from source
+
+Python 3 is enough to pack. The PowerShell script does the same on Windows.
 
 ```bash
-python tools/pack_mcaddon.py          # builds StonewardHolds-1.5.0.mcaddon (gitignored)
+python tools/pack_mcaddon.py          # writes StonewardHolds-1.5.0.mcaddon (gitignored)
+```
+
+```powershell
+powershell -File tools\pack_mcaddon.ps1
+```
+
+## Run the tests
+
+Node.js 18 or newer. No npm packages are required.
+
+```bash
 node tools/test_hold_plan.mjs         # hold layout / dig-plan checks
 node tools/test_work_rules.mjs        # dwarf job rules
 ```
 
-| Folder | What lives there |
+Offline checks cover the waypoint graph, job rules, and JSON. They are not a substitute for playing the world in Minecraft. This pack has not been clicked through inside Minecraft from the machine that prepared this repo; the first world test is yours. If a dwarf stands still, walk to them so the chunk stays loaded, then watch the path marker pull them along the corridor.
+
+## Layout
+
+| Path | Role |
 |--|--|
 | `behavior_packs/dwarfhold_bp/scripts` | Script API logic: `hold_plan.js` (layout), `hold_city.js` (carving), `dwarf_life.js` (schedules, jobs, children), `work_rules.js` |
 | `behavior_packs/dwarfhold_bp/entities` | Ten dwarf roles plus the path marker |
 | `resource_packs/dwarfhold_rp` | Models, textures, animations, language strings |
-| `tools` | Packer, JSON generator and offline tests |
+| `tools` | Packer, JSON generator, and offline tests |
 
 Built `.mcaddon` files are not committed; build one with the packer.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Markus Peterson. Minecraft is a trademark of Mojang/Microsoft; this is an unofficial fan add-on.
+MIT, see [LICENSE](LICENSE). Copyright (c) 2026 Markus Peterson.
+
+Minecraft is a trademark of Mojang Studios and Microsoft. Stoneward Holds is an unofficial fan add-on and is not affiliated with, endorsed by, or associated with Mojang or Microsoft.
